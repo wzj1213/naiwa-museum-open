@@ -1,0 +1,8 @@
+{
+  "name": "naiwa-presence-cleanup",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "main.mjs",
+  "engines": {"node": ">=20"}
+}

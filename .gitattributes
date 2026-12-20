@@ -1,0 +1,8 @@
+# Binary gallery assets must keep the same bytes on every platform.
+*.bin binary
+*.glb binary
+*.webp binary
+*.jpg binary
+*.png binary
+*.woff2 binary
+*.mp3 binary

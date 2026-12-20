@@ -1,0 +1,13 @@
+{
+ "walnut": ["smoked_walnut_veneer", "Jenelle van Heerden", "熏制胡桃木", 1024],
+ "sawn": ["black_walnut_veneer_02", "Jenelle van Heerden", "黑胡桃木", 768],
+ "hide": ["brown_leather", "Rob Tuytel", "棕色皮革", 768],
+ "plaster": ["white_plaster_02", "Rob Tuytel", "白色灰泥", 768],
+ "travertine": ["Travertine009", "ambientCG", "浅色洞石", 1024],
+ "statuario": ["Marble001", "ambientCG", "暖白大理石", 1024],
+ "pavestone": ["Marble005", "ambientCG", "银灰大理石", 1024],
+ "ashlar": ["sandstone_blocks_04", "Rob Tuytel", "日晒砂岩", 1024],
+ "terrace": ["stone_pavers", "Amal Kumar", "庭院石板", 1024],
+ "copper": ["Metal058B", "ambientCG", "风化铜板", 768],
+ "gild": ["Metal048C", "ambientCG", "金箔", 768]
+}

@@ -1,0 +1,212 @@
+/* Keep the contextual actions on the same baseline on mouse and touch. */
+#gestures{position:absolute;z-index:2;bottom:calc(4.5vh + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;gap:9px;pointer-events:none}
+#museum #gestures #object-tag,:is(#sit,#portrait,#shutter),#worship{position:static;left:auto;bottom:auto;right:auto;transform:none;min-height:44px;max-width:none;pointer-events:auto;white-space:nowrap;line-height:1.35;letter-spacing:.055em;border:1px solid #75502152;border-radius:6px;background:#fffaf0e8;box-shadow:0 4px 18px #33160018;filter:none;padding:8px 14px;font-size:14px;color:var(--umber);gap:8px}
+#worship svg,:is(#sit,#portrait,#shutter) svg{width:20px;height:20px;stroke-width:1.5}
+#worship kbd,:is(#sit,#portrait,#shutter) kbd{font-size:12px;padding:2px 6px}
+#museum #gestures button:hover{background:#fffdf6;color:#542c04;border-color:#976938}
+#museum.aiming #gestures button{min-height:39px;font-size:14px;padding:6px 13px}
+#worship[aria-disabled]{opacity:0;visibility:hidden;pointer-events:none}
+#gestures:has(#worship[aria-disabled]) :is(#sit,#portrait,#shutter,#object-tag){opacity:0;visibility:hidden}
+#gestures:has(#object-tag:not([hidden])) #worship{background:#72502bf7;color:#fff9e8}
+#gestures:has(#object-tag:not([hidden])) #worship kbd{border-color:#fbdfb29c;background:transparent}
+#gestures:has(#object-tag:not([hidden])) #worship:hover{background:#563c21;color:#fff}
+[data-night] #museum #gestures #object-tag,[data-night] #museum #gestures :is(#sit,#portrait,#shutter,#worship){color:#ffeac9;background:#14192be6;border-color:#aa926280}
+[data-night] #museum #gestures button:hover{color:#fff5e3;background:#25263b}
+#museum.hidden-hud #gestures,#museum.hidden-hud #reply{display:none}
+#reply{pointer-events:none;z-index:2;position:absolute;left:50%;transform:translateX(-50%);top:max(85px,11vh);display:flex;flex-direction:column;align-items:center;gap:3px;white-space:nowrap;isolation:isolate;color:#553119;animation:reveal-prayer .47s both}
+#reply:before{content:'';position:absolute;inset:-41px -100px;background:radial-gradient(ellipse closest-side,#fffef6fc 5%,#fff6dbba 49%,transparent);z-index:-1}
+#reply div{display:flex;align-items:center;gap:11px}
+#reply div svg{width:10px;height:10px;color:#a66920}
+#reply strong{font-size:clamp(22px,2vw,32px);font-weight:690;letter-spacing:.19em;text-indent:.19em;text-shadow:0 0 12px #fff7d1}
+#reply span{font-size:15px;letter-spacing:.086em;font-weight:580;text-shadow:0 0 5px #fffef5}
+#reply small{font:500 11px/1.8 var(--sans);letter-spacing:.125em;color:#805535}
+[data-night] #reply{color:#fff4cb}
+[data-night] #reply:before{background:radial-gradient(ellipse closest-side,#0a0b19ef,#131626a8 47%,transparent)}
+[data-night] #reply span,[data-night] #reply strong{text-shadow:0 0 15px #ffc5724d}
+[data-night] #reply small,[data-night] #reply div svg{color:#f8cb96}
+@keyframes reveal-prayer{from{opacity:0;transform:translate(-50%,9px)}to{opacity:1;transform:translate(-50%,0)}}
+#online-count{font:600 12px var(--sans);padding:1px 5px;border-radius:5px;letter-spacing:.02em;background:#fff9eead;box-shadow:inset 0 0 0 1px #8157263d;color:#66401c}
+[data-night] #online-count{background:#131b2fb0;color:#fff1d3;box-shadow:inset 0 0 0 1px #e1c38355}
+#companions{width:488px;overflow-y:auto;max-height:calc(100dvh - 28px);overscroll-behavior:contain}
+#companions .close-help{top:19px;right:19px}
+#companions h2{margin:12px 0 9px}
+.companions-heading{display:flex;gap:10px;align-items:center;justify-content:space-between}
+#selfie{font:500 13px var(--sans);color:var(--gold);min-height:39px;gap:6px}
+#selfie svg{width:18px;height:18px}
+.line-flag{display:flex;align-items:center;gap:8px;color:var(--gold);font:550 13px/1.6 var(--sans);letter-spacing:.06em}
+.line-flag svg,.group-foot svg,#save-picture svg{width:20px;height:20px}
+.group-intro,.group-tip,#render-note,#link-notice{font:400 13px/1.69 var(--sans);letter-spacing:.02em;color:var(--muted)}
+#my-pass,.group-roster button{width:100%;display:flex;align-items:center;gap:10px;font-size:15px;min-height:54px;border-block-start:1px solid var(--hair)}
+#my-pass{margin-top:19px}
+#my-pass small,.group-roster small,#link-line small{font:500 12px var(--sans);color:var(--muted)}
+#my-pass .action,.group-roster button span{margin-left:auto;font:500 13px var(--sans);color:var(--gold)}
+.group-roster i,#my-cloak{height:13px;width:13px;border-radius:100%;box-shadow:inset 0 0 0 2px #fffae1,0 0 0 1px #ae8d63}
+.group-roster{max-height:188px;overflow:auto}
+.group-roster button{min-height:45px}
+#link-line{border-block-start:1px solid var(--hair);display:flex;align-items:center;gap:21px;padding-top:20px}
+#link-line .inspect{margin:0;background:#49311e;padding:0 14px;font-size:14px;min-height:43px;min-width:158px;border:0;border-radius:5px;color:var(--ivory);letter-spacing:.1em;box-shadow:none}
+#link-line .inspect:hover{background:#724726}
+#link-line .inspect:before,#link-line .inspect:after{content:none}
+#link-line div{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+#pass-code{font:600 15px/1.2 var(--sans);letter-spacing:.13em}
+#companions input{color:var(--ink);background:#fffcf8;min-width:0;width:100%;border:1px solid var(--hair);border-radius:5px;padding:0 10px;height:40px;font:14px var(--sans)}
+#join-form{margin:16px 0 6px;display:flex;gap:15px}
+#join-form button{flex-shrink:0;min-width:50px;justify-content:center}
+#link-notice{color:#936432}
+.group-tip{margin-top:8px;font-size:12px}
+.group-foot{display:flex;align-items:center;gap:19px;margin-top:20px;border-top:1px solid var(--hair);padding-top:14px}
+.group-foot .action{margin-left:auto}
+.group-foot .subtle{min-height:40px;font:400 13px var(--sans);color:var(--muted)}
+.group-foot .subtle:hover{color:var(--ink)}
+.group-foot button:disabled{cursor:default;opacity:.55}
+#map-peers{color:#21777f}
+.render-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+#pixels{font:500 12px var(--sans);color:var(--gold);letter-spacing:.06em}
+#quality{display:grid;grid-template-columns:repeat(3,1fr);background:#ece5d8;border-radius:6px;padding:3px}
+#quality button{min-height:35px;justify-content:center;font-size:13px;font-weight:550;color:var(--muted)}
+#quality button[aria-pressed=true]{background:#fffdf7;box-shadow:0 1px 4px #4224071a;color:var(--umber);border-radius:4px}
+#render-note{margin:9px 0 4px;font-size:12px}
+#save-picture{gap:8px;font:550 13px var(--sans);min-height:38px}
+#save-picture kbd{line-height:1;padding:3px 5px}
+.render-settings{border-bottom:1px solid var(--hair);padding-bottom:8px;margin-bottom:7px}
+@media(min-width:781px) and (max-width:1100px){.tools{gap:11px}#journal span,.music span{display:none}#together span{display:none}#guidance{font-size:12px;gap:6px}}
+@media(min-width:621px) and (max-width:870px){#guidance{display:none}}
+@media(max-width:780px){
+ #museum #gestures #object-tag,#worship{font-size:13px;min-height:41px;gap:5px;padding:8px 11px}
+ #museum #gestures #object-tag span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;max-width:36vw}
+ #together{position:relative}#online-count{position:absolute;top:-2px;right:-3px;font-size:9px;line-height:12px;padding:0 3px}
+ #together:has(#online-count:not([hidden])) svg{transform:translateY(3px)}
+ #reply strong{font-size:21px}
+ #reply span{font-size:13px}
+}
+@media(pointer:coarse),(max-width:700px){
+ #gestures{bottom:calc(4.25vh + env(safe-area-inset-bottom))}
+ #worship kbd,:is(#sit,#portrait,#shutter) kbd,#selfie kbd,#wave kbd,#save-picture kbd{display:none}
+}
+@media(max-width:700px){
+ #gestures{bottom:calc(14.5vh + env(safe-area-inset-bottom));flex-flow:column-reverse;align-items:flex-end;transform:none;left:auto;right:var(--pad);gap:9px}
+ #museum #gestures #object-tag span{max-width:42vw}
+ #museum #gestures #object-tag,#worship{min-height:44px;max-width:57vw}
+ #worship{padding:8px 14px}
+ #reply{top:max(74px,10vh)}
+ #companions .close-help{top:11px;right:10px}
+ #link-line{gap:14px}
+ #link-line .inspect{min-width:137px;font-size:13px;padding-inline:11px}
+ #pass-code{font-size:13px}
+ #wave kbd{display:none}
+}
+@media(max-height:550px){
+ #reply{top:57px}
+ #reply strong{font-size:18px}#reply span{font-size:12px}
+ #gestures{bottom:calc(2vh + env(safe-area-inset-bottom))}
+}
+@media(max-width:700px) and (max-height:530px){
+ #gestures{bottom:calc(13vh + env(safe-area-inset-bottom))}
+ #reply small{display:none}
+}
+@media(max-width:385px){
+ .tools button{min-width:31px;width:31px}
+ .brand strong{font-size:13px;letter-spacing:.043em}
+ .brand .crest{width:27px}
+ #link-line .inspect{min-width:116px}
+}
+
+
+#guide-title:focus,#help-title:focus,#together-title:focus{outline:none}
+#museum:has(#reply:not([hidden])) .masthead,#museum:has(#reply:not([hidden])) #ops,#museum:has(#reply:not([hidden])) .location,#museum:has(#reply:not([hidden])) #crosshair{opacity:0;visibility:hidden}
+#museum:has(#reply:not([hidden])) #joystick{opacity:.13}
+#museum #reply{top:calc(max(14px,4.5vh) + env(safe-area-inset-top))}
+#museum #reply:before{inset:-43px -120px}
+@media(prefers-reduced-motion:no-preference){
+ .masthead,#ops,.location{transition:opacity .5s,visibility .5s}
+ #museum:has(#reply:not([hidden])) :is(.masthead,.location,#ops){transition-duration:.24s}
+}
+@media(max-height:490px){
+ #museum #reply{top:calc(8px + env(safe-area-inset-top));gap:0;line-height:1.4}
+ #reply strong{font-size:17px}
+}
+
+#touch-moves{display:none}
+@media(pointer:coarse){
+ #touch-moves{display:flex;gap:10px;position:absolute;right:var(--pad);bottom:calc(13vh + env(safe-area-inset-bottom));align-items:flex-end}
+ #touch-moves button{width:48px;height:48px;touch-action:none;border-radius:50%;background:#fff8e6ad;color:#543617;border:1px solid #865d324a;box-shadow:0 1px 8px #40200f12,inset 0 0 0 3px #ffffff38}
+ #touch-moves #jump{width:60px;height:60px}
+ #touch-moves svg{width:24px;height:24px;stroke-width:1.55}
+ #touch-moves #jump svg{width:27px;height:27px}
+ #touch-moves button:active,#touch-moves #duck[aria-pressed=true],#joystick.dashing{background:#543b21c7;color:#fff}
+ [data-night] #touch-moves button{background:#152338a6;color:#fff3e0}
+ #museum:has(#reply:not([hidden])) #touch-moves{opacity:.13}
+ #museum.hidden-hud #touch-moves{display:none}
+}
+@media(pointer:coarse) and (max-width:700px){
+ #museum #gestures{bottom:calc(13vh + 73px + env(safe-area-inset-bottom))}
+ #guidance{display:none}
+}
+@media(pointer:coarse) and (max-height:550px){
+ #touch-moves{bottom:calc(16vh + env(safe-area-inset-bottom))}
+ #touch-moves #jump{width:52px;height:52px}
+ #museum #gestures{bottom:calc(3vh + env(safe-area-inset-bottom));left:50%;right:auto;transform:translateX(-50%);flex-direction:row}
+ #museum #gestures #object-tag span{max-width:21vw}
+}
+@media(min-width:861px) and (max-width:1200px){
+ #museum:has(#object-tag:not([hidden])) #guidance{display:none}
+}
+@media(max-width:990px){#guidance{display:none}}
+
+/* Gesture palette and the independent action preferences. */
+#acts,#perspective{min-height:44px;gap:7px}
+#acts svg,#group-acts svg,#perspective svg{width:21px;height:21px}
+#perspective[aria-pressed=true] kbd{background:var(--umber);color:var(--ivory)}
+[data-night] #perspective[aria-pressed=true] kbd{background:#f3d79c;color:#352519}
+.aiming #acts,.aiming #perspective,.portrait #perspective{display:none}
+/* Keep the bottom of the frame clear of hints while looking at the
+   sleeves. Buttons stay in place and touch input stays active. */
+#museum.self-laugh #guidance{opacity:0;transition-duration:.16s}
+.self-laugh #shade::after{opacity:.22}
+.self-laugh #joystick:not(:active):not(.dashing),.self-laugh #touch-moves:not(:active):not(:focus-within){opacity:.44}
+@media(prefers-reduced-motion:no-preference){
+ #shade::after,#joystick,#touch-moves{transition:opacity .2s}
+}
+#view-row{min-height:36px}
+#view-row kbd{margin-left:5px}
+#view-hint{font-size:12px;color:var(--muted);line-height:1.55;margin:4px 0 17px;padding-bottom:13px;border-bottom:1px solid var(--hair)}
+#bindings kbd{background:transparent;line-height:1;border-color:var(--hair);text-align:center;letter-spacing:0}
+#key-hint,#prayer-hint{font:400 12px/1.65 var(--sans);color:var(--muted);letter-spacing:.018em}
+#prayer-hint{font-variant-numeric:tabular-nums;margin:-4px 0 16px}
+.pref-tabs{display:flex;gap:25px;border-bottom:1px solid var(--hair);margin-top:9px;align-items:center}
+.pref-tabs button{font:520 14px var(--sans);min-height:44px;color:var(--muted);letter-spacing:.04em;border-bottom:2px solid transparent;margin-bottom:-1px}
+.pref-tabs button[aria-pressed=true]{color:var(--gold);font-weight:650;border-color:var(--gold)}
+#act-settings{margin-top:9px}
+#bindings{border-block:1px solid var(--hair);padding-block:6px}
+#bindings button{width:100%;min-height:52px;gap:14px;justify-content:flex-start;letter-spacing:.05em;padding-inline:3px;border-radius:4px}
+#bindings svg{width:24px;height:24px;color:var(--gold)}
+#bindings kbd{margin-left:auto;font-size:14px;min-width:60px;box-shadow:0 2px 0 var(--hair);padding:7px 12px}
+#bindings button[aria-pressed=true] kbd,#key-choices button[aria-pressed=true]{background:var(--gold);color:var(--ivory)}
+#key-hint{min-height:27px;margin-block:12px 2px}
+#key-choices{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;margin:4px 0 10px}
+#key-choices button{height:35px;border:1px solid var(--hair);border-radius:4px;font-size:13px}
+#key-choices button[data-code="Digit1"]{grid-column:1}
+@media(hover:hover){
+ #acts:hover,#perspective:hover,#edit-acts:hover,.pref-tabs button:hover{color:var(--gold)}
+ #bindings button:hover,#key-choices button:hover{background:#bb914c1d}
+}
+@media(max-width:1100px){
+ #museum:has(#gestures button:not([hidden])) #guidance{display:none}
+}
+@media(max-width:840px),(pointer:coarse){
+ #acts,#perspective{width:42px}#acts svg,#perspective svg{width:24px;height:24px}
+ #acts span,#acts kbd,#perspective span,#perspective kbd,#view-row kbd{display:none}
+ #perspective[aria-pressed=true] svg{fill:#ca9b5459}
+ [data-night] #perspective[aria-pressed=true] svg{fill:#ffde936b}
+ #ops{gap:7px}
+ #key-choices{grid-template-columns:repeat(5,1fr);gap:6px}
+ #key-choices button{height:40px}
+}
+@media(max-width:480px),(max-height:650px){
+ .pref-tabs{margin-top:4px;gap:19px}
+ #bindings button{min-height:48px}
+ #act-settings{margin-top:6px}
+}
+[data-night] #instruction #quality{background:#ffffff13}
+[data-night] #instruction #quality button[aria-pressed=true]{background:#ffffff1a;color:var(--ink)}
+[data-night] #instruction .switch-row input:not(:checked){background:#677182}

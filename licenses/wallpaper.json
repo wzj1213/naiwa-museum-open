@@ -1,0 +1,313 @@
+{
+  "manifest": "https://raw.githubusercontent.com/Nailong-Studio/NaiWa-Wallpaper/main/assets.json",
+  "generated": "2026-11-26",
+  "sha256": "a2e7c8b0a161efad64b6b10510f311ef08a4a9cfe1dbc84c7063fc1f28d1a238",
+  "items": {
+    "alps": {
+      "file": "classic/奶蛙-奶破蛙翻越阿尔卑斯山-02.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "dcafff887d7930fa13609b238e30e7476d3afa1f8f8a2a3386036d0d66ecc692"
+    },
+    "alps-alt": {
+      "file": "classic/奶蛙-奶破蛙翻越阿尔卑斯山.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "3f3b6e7e770fa492a4b0f4d845ef98666506ee2d3d5b139f8527d7eac56af64f"
+    },
+    "altar": {
+      "file": "classic/奶蛙-以利蛙在迦密山.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "a1b496a9a4ea1236ad92659ae036b572d1eab5c42e171e48c5accc3df6d443a5"
+    },
+    "angel-source": {
+      "file": "emotes/奶蛙-表情-天使模式.webp",
+      "source": "WencueCryforme/NaiWa-Universe（GitHub）",
+      "license": "MIT / 作者声明不主张版权（WencueCryforme/NaiWa-Universe）",
+      "localSha256": "94c629a16e1629c53862c751d03033ec515a9c29e0cd43202ed16f96179559cb"
+    },
+    "apparition": {
+      "file": "classic/奶蛙-天使向奶蛙显现.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "bcfabba20fa48a6a15791f0a99b202c806f8bc8d7652742930ebc08842b26429"
+    },
+    "apple": {
+      "file": "classic/奶蛙-人类之子.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "409301a1bbc1e9eeece82f0af40d4af18e7ff4a4b45de718b482e441b867eb6a"
+    },
+    "archangel": {
+      "file": "classic/奶蛙-大天使长的最后审判.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "c74022c82f6d4a743cbb0b7ff9fa77b7b22f2f2b6bc648528b0bdc1721470867"
+    },
+    "breda": {
+      "file": "classic/奶蛙-投降.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "f7e76a87b325f8a475074ab1ec3b85071224dc5c3f9508b2de3f3556abf65f90"
+    },
+    "cadet": {
+      "file": "classic/奶蛙-奶破蛙在军校.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "f997bc358244fd620b9689608dba394942199291e216e6af78a0bb7f63e4c67c"
+    },
+    "caesar": {
+      "file": "classic/奶蛙-奶撒之死.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "9594125f318299e15dd95a50c55a43169e2b7e186fe80a308edab562cd81b34a"
+    },
+    "calling": {
+      "file": "classic/奶蛙-召唤奶蛙.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "7d5221f8c05a22195db148246f4b2be0f20dd92e3c966a9779265b26951104f5"
+    },
+    "campaign": {
+      "file": "classic/奶蛙-奶破蛙在战场.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "69d0a7e0d7b393580cdff4bd2502ba3d3bc0beafd0b8d2f15bd9b350610dd5cc"
+    },
+    "cliff": {
+      "file": "classic/奶蛙-海崖上的安眠.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "dacd25f7118445d6abca599431f86787ad0e4f9f0a8ceedd08ad3b5d5f801473"
+    },
+    "coast": {
+      "file": "classic/奶蛙-海边的房间.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "2e25e1937c1c8ce514b4fd908995a0af345e3fa9e8452633ddfab42044319918"
+    },
+    "conversion": {
+      "file": "classic/奶蛙-圣奶蛙归信.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "715c3d680bc3b6165f9bfef828185f491903d77edbaca19be6576487bfc00721"
+    },
+    "coronation": {
+      "file": "classic/奶蛙-奶破蛙的加冕典礼.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "f6957409504e59d0cb6840a175cacb1bed423d6590840cc435b0761809c924c0"
+    },
+    "creation": {
+      "file": "classic/奶蛙-创造奶蛙-03.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "89c79617b96bd93957231f0468f390a68f9943af91183f742ab6eefadcea366b"
+    },
+    "cupid": {
+      "file": "classic/奶蛙-丘比特与普绪克.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "696a1433472661af32cc719fbc05739968f227e73351db550f44388b9793bb9c"
+    },
+    "delaware": {
+      "file": "classic/奶蛙-渡河.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "c3e6268ebd23ec5561d249a591c86acb71b405a43d3c07ecdbf4eca6d5337edb"
+    },
+    "exodus": {
+      "file": "classic/奶蛙-奶西分海.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "d07fbce5e73ef369a236f540a0014c4cef92dee8727d9eabffebd82e78890c70"
+    },
+    "gothic": {
+      "file": "classic/奶蛙-美国哥特式.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "560f1e754c72cdd68c79129f48d776aab9179e05efe59d6898c4a5f36f4e131e"
+    },
+    "greatwave-alt": {
+      "file": "classic/奶蛙-神奈川冲浪里.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "4e11881bfedecdb45a2f91febed455ecf5748720b4257a6f4b8d7037eab9b53e"
+    },
+    "island-alt": {
+      "file": "classic/奶蛙-大碗岛的星期天下午.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "4a39659c9ef08a51367fcf9521eeeefd471604e03d1fefab883ebcbb36e7db17"
+    },
+    "liberty-alt": {
+      "file": "classic/奶蛙-自由引导奶蛙-02.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "9627dc8d6ec9770ca077c467efed677a9781c2e5317119fd061620c699c3c946"
+    },
+    "lilies": {
+      "file": "classic/奶蛙-睡莲.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "d7b7bb1a388847e3a3badcff6455b9106820930e30255ec4084add44777dc208"
+    },
+    "lisa": {
+      "file": "classic/奶蛙-蒙娜丽莎.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "b009b7912ed7eac604891a8d5503496b118d418ecbc6a2678b220a2f0a00679b"
+    },
+    "marat": {
+      "file": "classic/奶蛙-马拉之死.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "a811ed9eb1ce5f0288ad7af31ac64ddd02f96c54a07bfd3b7c1cc682606e3e11"
+    },
+    "memory": {
+      "file": "classic/奶蛙-记忆的永恒.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "e27dae45ed7267bc9eb63e3b91ac123123b9f486c78824029a0e3e3a95f6aab4"
+    },
+    "nighthawks": {
+      "file": "classic/奶蛙-夜鹰.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "39d010c4945990ac6e0d5d06ff744ecd78251655afc85aea96f924a0a6ee2dca"
+    },
+    "parasol-alt": {
+      "file": "classic/奶蛙-撑阳伞的奶蛙-02.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "9380d32e64779c1b052fcc1bbc922177c52e01047e22ee4106fa3434271313c2"
+    },
+    "pavilion": {
+      "file": "classic/奶蛙-宋画楼阁.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "cf98bb4f42ed7a6ed97477fa3132b2d6313d5327c275ad28d5c1b84019d20496"
+    },
+    "pearl": {
+      "file": "classic/奶蛙-戴珍珠耳环的少女.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "f93b63c20357a44946f195fcfbd39a19d31df3cbac928e63d98178718b220895"
+    },
+    "pieta": {
+      "file": "classic/奶蛙-圣母怜奶蛙.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "498bc45a1356888ff13215509099d563783b67b94c8fcc7c75feedc8c6e740d9"
+    },
+    "pilgrimage": {
+      "file": "classic/奶蛙-朝圣.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "a28c5df1d5192ca10363f292e82fd9de1217bc4729e2e36dcb6b04fb687bd790"
+    },
+    "psyche": {
+      "file": "classic/奶蛙-丘比蛙唤醒普绪蛙-02.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "9554868c7c1bc1d467c77fa9d68b9973af1c27494f6f8e6c4ab0b5afa62ec5fa"
+    },
+    "raft": {
+      "file": "classic/奶蛙-之筏.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "9f082627f7bf39f01c4ff525567c11a198c0cc803d7871e128506d706cecb044"
+    },
+    "resurrection": {
+      "file": "classic/奶蛙-复活.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "d83b265be69446784587ff7ce71625bf21990881ce90e0be1ae3ccb85af114b6"
+    },
+    "riders": {
+      "file": "classic/奶蛙-天启四奶蛙.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "176eee2caffdfc4cd645368882bcf9af1956e1d5c58650eb346390aedcf5d8ab"
+    },
+    "scream-alt": {
+      "file": "classic/奶蛙-呐喊.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "c6be88cfea2326577e412a48a69bf3be09f49665b8dd3e7679e8a4ff54ba5a7c"
+    },
+    "scroll": {
+      "file": "classic/奶蛙-千里江山图.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "4620cd8b4b730bbae90645e2b9eae1aa49904ff59927b3ff3c1088b88b52ee85"
+    },
+    "shade": {
+      "file": "classic/奶蛙-树荫下的奶蛙.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "9f3fa33d77ead8f3b57432cd8a76a16f7d5674fe30059e47f1b571b4352966ee"
+    },
+    "socrates": {
+      "file": "classic/奶蛙-之死.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "889600db9442462d2dff4766966177e0f210f3f67c9c0c4ec6ab3ae3f1c9993e"
+    },
+    "staircase": {
+      "file": "classic/奶蛙-在塔楼阶梯上的会面.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "ab5be5a08207fd9fa072dda69bd6f5cf804b2114a7bd12e412c0e830687c5ffe"
+    },
+    "starry": {
+      "file": "classic/奶蛙-星月夜.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "060a8372e860d8b81768ea533f3c95f0d503978c5b411baebd1eb2bc6d1689ad"
+    },
+    "sunflowers": {
+      "file": "classic/奶蛙-向日葵.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "e84b91fde5b98d7c27b3e9e792a080c33a408ecd60f16693466943fe5d7ec4ae"
+    },
+    "supper": {
+      "file": "classic/奶蛙-最唐的晚餐-03.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "528f1b84fc8ed4d58ac76814d142c7cbb3579e78f47b7045d9257d53d2bebb0b"
+    },
+    "touch": {
+      "file": "classic/奶蛙-创造奶蛙-02.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "8f38d7813382b9f266ab2fd3c57a7a2f5d84787ca008ef5369848e0f046ac64c"
+    },
+    "transfiguration": {
+      "file": "classic/奶蛙-变容（纯享版）.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "cb5d78ba693e39f3f6d1c04ed5ca9c3853e636b61b97ff01cc36ec1c1f53ac2d"
+    },
+    "venus": {
+      "file": "classic/奶蛙-维纳斯的诞生.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "ad9071519bf1ee2ac893a683b27870d268552539436db5d243b3e0dad8e4b192"
+    },
+    "wanderer-alt": {
+      "file": "classic/奶蛙-雾海上的旅人.jpg",
+      "source": "nit5607/naiwa-art-style（MIT）",
+      "license": "MIT",
+      "localSha256": "679b1af07ff77b19baba3f80bd782a2575c57995be713cc976de49724fc740cd"
+    },
+    "watch": {
+      "file": "classic/奶蛙-夜巡-02.jpg",
+      "source": "奶蛙艺术圣殿",
+      "license": "MIT（本仓库自制）",
+      "localSha256": "98b9a9adc3a3ee7256302e260f8f55c9726ce2c3f11ab9a5d74a86df05f6a33d"
+    }
+  }
+}

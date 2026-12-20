@@ -1,0 +1,115 @@
+/* The compass and watch have separate targets. Keep the middle of the
+   screen available for the artwork, including in a narrow touch view. */
+.location{--brass:#775025;--face:#fffbef99;--pivot:#fff0b7;--divider:#72512d67}
+#clock{position:relative;min-height:44px;gap:12px;padding-left:19px;text-align:left}
+#clock:before{content:"";position:absolute;left:0;height:31px;width:1px;background:var(--divider)}
+#clock .dial{height:44px;width:44px;color:var(--brass);stroke-linecap:butt}
+#clock:is(:hover,[aria-expanded=true]) .dial{--face:#fffbf1}
+.clock-readout{display:flex;flex-direction:column;gap:3px;min-width:73px}
+.clock-readout small,.clock-copy p{display:flex;align-items:center;gap:7px;font:550 11px/1.22 var(--sans);color:var(--brass);letter-spacing:.065em}
+.clock-readout i,.clock-copy i{display:block;width:3px;height:3px;border-radius:50%;background:currentColor;opacity:.81}
+#clock-rate{letter-spacing:.04em}
+#museum-time{font:640 21px/1.2 var(--roman);letter-spacing:.058em;font-variant-numeric:lining-nums tabular-nums}
+[data-night] .location{--brass:#ffe4b2;--face:#16203c9c;--pivot:#d7a040;--divider:#ffe9b473}
+[data-night] #clock:is(:hover,[aria-expanded=true]) .dial{--face:#15233a}
+[data-night] #clock:hover{color:#ffda92}
+#museum .location:has(#clock[aria-expanded=true]){z-index:5;opacity:1;filter:none}
+
+#clock-panel{
+ --rule:#a27f484a;--accent:#845826;--secondary:#755e42;
+ position:absolute;left:0;bottom:calc(100% + 17px);width:min(392px,100vw - var(--pad)*2);
+ max-height:calc(92dvh - 69px - env(safe-area-inset-top) - env(safe-area-inset-bottom));overflow:auto;
+ padding:20px 24px 17px;box-shadow:0 12px 48px #2d201533,inset 0 0 0 5px var(--ivory),inset 0 0 0 6px var(--rule);
+ background:var(--ivory);border:1px solid #a77b40a1;color:var(--ink);text-shadow:none;touch-action:pan-y;overscroll-behavior:contain;
+}
+#clock-close{position:absolute;right:6px;top:6px;color:var(--secondary)}
+#clock-close svg{width:17px;height:17px}
+#clock-close:hover{color:var(--ink)}
+#clock-close:focus-visible{outline-offset:-4px}
+.clock-portrait{display:flex;align-items:center;gap:28px}
+.orrery{width:46%;height:auto;filter:drop-shadow(0 3px 4px #27160626)}
+.clock-copy{flex:1;display:grid;justify-items:start}
+.clock-copy h2{font-size:17px;letter-spacing:.15em;line-height:1.5}
+#clock-large{font:600 36px/1.45 var(--roman);letter-spacing:.024em;font-variant-numeric:tabular-nums lining-nums}
+.clock-copy p{color:var(--accent);font-size:13px;letter-spacing:.04em}
+.clock-copy .ico,.clock-counts .ico{height:16px;width:16px;stroke-width:1.7;color:var(--accent)}
+.clock-counts{display:grid;gap:8px;margin-block:15px 11px;padding:13px 2px;border-block:1px solid var(--rule);font:500 14px/1.45 var(--sans);font-variant-numeric:tabular-nums}
+.clock-counts p,.clock-counts p>span{display:flex;align-items:center;gap:10px}
+.clock-counts p{justify-content:space-between}
+.clock-counts time{letter-spacing:.035em;font-size:13px;color:var(--secondary)}
+.clock-counts b{font-size:15px;font-weight:560;letter-spacing:.02em}
+#clock-explain{text-align:center;font:500 13px/1.7 var(--sans);color:var(--secondary);letter-spacing:.03em}
+[data-night] #clock-panel{--ink:#fff3d7;--accent:#ffd68d;--secondary:#dfd6be;--ivory:#18243a;--rule:#e6c08b59;--focus:#f8d895}
+@media(prefers-reduced-motion:no-preference){
+ #clock-panel:not([hidden]){animation:read-clock .19s var(--ease) both}
+ @keyframes read-clock{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(max-width:1060px){
+ .location{gap:13px}
+ #clock{padding-left:14px;gap:9px}
+ #clock .dial{width:39px;height:39px}
+ .clock-readout{min-width:66px}
+}
+@media(max-width:930px),(max-height:550px){
+ #clock .dial{display:none}
+ .location{gap:10px}
+ #clock{padding-left:11px}
+ .clock-readout small{font-size:10px;gap:5px;letter-spacing:.04em}
+ .clock-readout{min-width:60px}
+ #museum-time{font-size:18px}
+}
+@media(max-width:620px){
+ #location{gap:7px}
+ .where b{font-size:15px;letter-spacing:.05em;white-space:nowrap;max-width:5.4em;text-overflow:ellipsis;overflow:hidden}
+ #location .medallion{height:34px;width:34px}
+ #location .medallion svg{height:31px;width:31px}
+}
+@media(max-width:420px),(max-height:450px){
+ #clock-panel{padding:16px 17px 14px}
+ .clock-portrait{gap:18px}
+ .clock-copy h2{font-size:15px}
+ #clock-large{font-size:30px}
+ .clock-copy p{font-size:12px;gap:5px}
+ .clock-counts{margin-block:10px 8px;padding-block:10px}
+ #clock-explain{font-size:12px;letter-spacing:0}
+}
+@media(max-width:385px){
+ .location{gap:7px}
+ #clock{padding-left:8px}
+ #location .medallion{width:29px;height:29px}
+ #location .medallion svg{width:27px;height:27px}
+ #location{gap:4px}
+ #museum #ops{gap:2px}
+ .where b{font-size:14px}
+ .clock-portrait{gap:14px}
+ .orrery{width:43%}
+ #clock-explain{font-size:11px}
+}
+@media(max-width:337px){
+ #location .medallion{display:none}
+}
+@media(max-height:450px) and (min-width:481px){
+ .orrery{width:112px}
+ #clock-panel{width:330px}
+}
+@media(max-height:380px) and (min-width:481px){
+ #clock-panel{width:min(402px,90vw);padding-block:12px}
+ .clock-portrait{justify-content:center;gap:23px}
+ .clock-copy{flex:none}
+ .orrery{width:84px}
+ .clock-copy h2{font-size:14px}
+ #clock-large{font-size:24px}
+ .clock-counts{gap:4px;margin-block:7px;padding-block:6px}
+}
+@media(max-height:550px) and (max-width:900px) and (pointer:coarse){
+ #museum:has(#gestures button:not([hidden])) .where{display:none}
+ .location{gap:5px}
+ #clock{padding-left:6px}
+ #clock .clock-readout{min-width:52px}
+ #clock small{gap:4px;letter-spacing:0}
+ #museum #gestures:has(#portrait:not([hidden])){left:calc(50% - 15px)}
+}
+@media(max-height:550px) and (max-width:670px) and (pointer:coarse){
+ #museum #gestures:has(#portrait:not([hidden])) :is(#sit,#portrait,#worship) svg{display:none}
+ #museum #gestures:has(#portrait:not([hidden])) button{min-width:45px}
+}

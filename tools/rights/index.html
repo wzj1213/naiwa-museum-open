@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; font-src data:; media-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>馆藏授权核对 · 神圣奶蛙博物馆</title>
+<style>{{STYLE}}</style>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+{{CREST}}
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="music" viewBox="0 0 24 24"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.4"/></symbol>
+</defs></svg>
+<header>
+ <div class="brand"><svg class="crest" aria-hidden="true"><use href="#sigil"/></svg>
+ <div>神圣奶蛙博物馆<small lang="en">Museum Sacrum Naiwa</small></div></div>
+ <h1>馆藏授权核对</h1>
+ <button id="about"><svg aria-hidden="true"><use href="#info"/></svg><span>核对说明</span></button>
+ <button id="export" title="导出当前筛选结果为 CSV"><svg aria-hidden="true"><use href="#download"/></svg>导出表格</button>
+</header>
+<main>
+ <section class="inventory" aria-label="来源清单">
+  <div class="filter">
+   <div class="switch" role="group" aria-label="筛选许可状态">
+    <button data-state="pending" aria-pressed="true">待确认 <span></span></button>
+    <button data-state="recorded" aria-pressed="false">有许可记录 <span></span></button>
+    <button data-state="all" aria-pressed="false">全部 <span></span></button>
+   </div>
+   <div class="fields">
+    <label><svg aria-hidden="true"><use href="#search"/></svg><input id="query" type="search" aria-label="搜索展名、编号、作者或文件名" placeholder="搜索展名、编号或文件名" autocomplete="off"></label>
+    <select id="library" aria-label="按来源筛选"><option value="">全部来源</option></select>
+   </div>
+   <div class="result"><output id="found" aria-live="polite"></output><button id="reset" hidden>重置筛选</button></div>
+  </div>
+  <div id="rows" aria-label="匹配的素材"></div>
+  <div class="empty" hidden><h2>没有匹配的素材</h2><p>试试更短的展名，或清除筛选条件。</p><button id="clear">清除筛选</button></div>
+ </section>
+ <article id="entry" aria-label="素材档案">
+  <nav aria-label="切换记录">
+   <button id="back"><svg class="flip" aria-hidden="true"><use href="#arrow"/></svg>目录</button>
+   <span id="folio"></span>
+   <div><button id="prev" aria-label="上一项" title="上一项，方向键向左"><svg class="flip" aria-hidden="true"><use href="#arrow"/></svg></button>
+   <button id="next" aria-label="下一项" title="下一项，方向键向右"><svg aria-hidden="true"><use href="#arrow"/></svg></button></div>
+  </nav>
+  <div class="record">
+   <figure id="stage"><img alt="" id="plate" hidden><div class="audio" hidden><svg aria-hidden="true"><use href="#music"/></svg><audio controls preload="metadata" aria-label="试听大笑音轨"></audio></div></figure>
+   <div class="caption">
+    <div class="intro"><div><p id="place"></p><h2 id="title" tabindex="-1"></h2></div><strong id="state"></strong></div>
+    <dl>
+     <dt>署名与出处</dt><dd id="credit"></dd>
+     <dt>来源标题</dt><dd id="original"></dd>
+     <dt>核对范围</dt><dd id="rights"></dd>
+     <dt>关联文件</dt><dd id="paths"></dd>
+    </dl>
+   </div>
+  </div>
+ </article>
+</main>
+<dialog id="help" aria-labelledby="help-title">
+ <form method="dialog"><button value="close" aria-label="关闭说明">×</button></form>
+ <h2 id="help-title">核对说明</h2>
+ <p id="totals"></p>
+ <h3>如何判断一项记录</h3>
+ <p>「待确认」表示尚未记录足以支持随游戏分发的依据。「有许可记录」表示找到了对应文件的上游声明，仍需核对署名、具体版本和其他第三方权利。原创程序和文档的 MIT 许可不覆盖全套素材。</p>
+ <h3>怎样留存核对结果</h3>
+ <p>选择状态和来源，或搜索文件名。按左右方向键翻阅。导出的 CSV 只含当前筛选结果，另留了「跟进状态」「授权依据」「备注」三列，方便在表格中记录。</p>
+ <p>预览、查询和导出都在本机完成。只有主动点击来源链接，浏览器才会访问外部站点。三维作品使用预览图，重绘与原图按同一来源核对。画面中的作品也会出现在截图和构建包中。</p>
+ <details><summary>代码、字体与素材声明</summary>{{NOTICES}}</details>
+</dialog>
+<script type="application/json" id="data">{{DATA}}</script>
+<script>{{APP}}</script>
+</body>
+</html>

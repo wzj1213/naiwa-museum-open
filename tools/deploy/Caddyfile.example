@@ -1,0 +1,4 @@
+# 将示例域名替换为实际指向本机的展馆域名。使用宿主机的 Caddy。
+museum.example.com {
+    reverse_proxy 127.0.0.1:4179
+}

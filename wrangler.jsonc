@@ -1,0 +1,16 @@
+{
+  "name": "naiwa-museum",
+  "main": "edge/worker.js",
+  "compatibility_date": "2026-07-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/live", "/healthz"]
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "MUSEUM", "class_name": "Museum" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Museum"] }],
+  "build": { "command": "npm run build:worker" }
+}

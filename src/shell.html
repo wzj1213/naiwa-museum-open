@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fffaf1">
+<meta name="description" content="神圣奶蛙博物馆。沿弧梯登上天使回廊，参观十七间展厅与一座花园。看 144 件奶蛙藏品，在天使像前与同伴合掌。">
+<title>神圣奶蛙博物馆 · 自由漫游</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cellipse cx='32' cy='8' rx='17' ry='5' fill='none' stroke='%23c88c27' stroke-width='4'/%3E%3Cpath d='M8 56Q8 17 32 17T56 56Z' fill='%23ffe09a'/%3E%3Cg fill='%2336291a' stroke='%239eaa62' stroke-width='4'%3E%3Ccircle cx='21' cy='34' r='6'/%3E%3Ccircle cx='43' cy='34' r='6'/%3E%3C/g%3E%3Cpath d='M26 45h12' stroke='%2336291a' stroke-width='2'/%3E%3C/svg%3E">
+<style>/*THEME*/</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+  <defs>
+    <path id="feather" d="M34 30C22 14 15 24 2 8c0 8 5 13 13 17C8 24 7 22 5 20c2 9 12 12 18 12l-10 1c2 4 9 5 16 4l-7 3c4 2 9 1 13-1M6 15c9 8 17 6 24 14m-17-5 13 5m-7 1 10 2m-5 3 6 0"/>
+    <symbol id="sigil" viewBox="0 0 96 60">
+      <g stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+        <use href="#feather"/><use href="#feather" transform="translate(96 0) scale(-1 1)"/>
+        <path d="M32 44c5-7 2-27 16-27s11 20 16 27c-9 2-13 3-16 9-3-6-7-7-16-9Z" fill="currentColor" fill-opacity=".06"/>
+        <ellipse cx="48" cy="11" rx="14" ry="3.2"/>
+        <path d="m48 0 1.3 3.4L53 4.5l-3.7 1.2L48 10l-1.3-4.3L43 4.5l3.7-1.1Z" fill="currentColor" stroke="none"/>
+        <circle cx="42.5" cy="27.5" r="2.15"/><circle cx="53.5" cy="27.5" r="2.15"/>
+        <path d="M45 33h6m-3 4v10m-7-3q5-1 7-7 2 6 7 7m-22 4q6 .4 10 5m20-5q-6 .4-10 5"/>
+        <circle cx="48" cy="57.6" r="1.25" fill="currentColor" stroke="none"/>
+      </g>
+    </symbol>
+    <symbol id="dial" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4"/><circle cx="12" cy="12" r="3.5"/><path d="m5.4 5.4 4.1 4.1M14.5 14.5l4.1 4.1m0-13.2-4.1 4.1m-5 5-4.1 4.1"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path d="M12 0C13.5 9 15 10.5 24 12 15 13.5 13.5 15 12 24 10.5 15 9 13.5 0 12 9 10.5 10.5 9 12 0Z" stroke="none" fill="currentColor"/></symbol>
+    <symbol id="guests" viewBox="0 0 24 24"><path d="M14.3 20v-1c0-3.1-2.3-5.1-6-5.1s-6 2-6 5.1v1M21.8 20v-1.3c0-2.3-1.9-4.5-4.9-4.7M16.1 4.9a3.4 3.4 0 0 1 0 6.6"/><circle cx="8.3" cy="8.1" r="3.5"/></symbol>
+    <symbol id="seat" viewBox="0 0 24 24"><path d="M2.5 13.5v-2.6q0-1.4 1.4-1.4h16.2q1.4 0 1.4 1.4v2.6zM5 14v4.5m14-4.5v4.5M4 18.5h2m12 0h2M7 9.3V6m10 3.3V6M5 6h14"/></symbol>
+    <symbol id="prayer" viewBox="0 0 28 28"><path d="M4.5 22.5C2.9 19.5 3.6 16.5 7 13L10.8 5C12 3 14 3.5 14 6.5v9.2c0 4.8-1.4 6.6-4.5 9.3m-5-2.5 5 2.5m-1.7-7.6 3.9-6.6m11.8 11.7C25.1 19.5 24.4 16.5 21 13L17.2 5C16 3 14 3.5 14 6.5v9.2c0 4.8 1.4 6.6 4.5 9.3m5-2.5-5 2.5m1.7-7.6-3.9-6.6M5 8 3 6m20 2 2-2"/></symbol>
+    <symbol id="frog-smile" viewBox="0 0 28 28"><path d="M4 10C2.4 3.4 9.8 1 12 6h4c2.2-5 9.6-2.6 8 4 5.1 6.5-.4 14-10 14S-.9 16.5 4 10Z"/><path d="M6.4 11q1.8-3.2 3.8 0m7.6 0q1.9-3.2 3.8 0M8 15q6 2.5 12 0c-1 6.8-11 6.8-12 0Z"/></symbol>
+    <symbol id="hand-wave" viewBox="0 0 28 28"><path d="m9.3 15-5-7q-1.4-2.2.6-2.7 1-.2 2 1l4.5 5.9-4.8-8q-.9-2.6 1.8-2.1.5.1 1.1 1l4.8 7-3.1-5.6q-.9-2.4 1.7-2.1.6 0 1.4 1.2l3.9 6-1.7-3.2q-.8-2.5 1.6-2.4.8 0 1.7 1.6l3.5 6.4C28 21 17 30 9 22l-6-7c-1.7-2.3 1.1-3.7 2.7-2.2l4.1 3.5q4.5-4.1 7.5-1M2 19q.8 3.8 5 5.3M21 1q3.2 1.3 4 5"/></symbol>
+    <symbol id="two-fingers" viewBox="0 0 28 28"><path d="M2 7h7v3q3 .2 3 3v10a1.5 1.5 0 0 1-3 0v-7 6a1.5 1.5 0 0 1-3 0v-7l-2-1q-2-1-2-3ZM26 21h-7v-3q-3-.2-3-3V5a1.5 1.5 0 0 1 3 0v7-6a1.5 1.5 0 0 1 3 0v7l2 1q2 1 2 3ZM4 15l3-2m17 0-3 2M11 4l1-2m5 22-1 2"/></symbol>
+    <symbol id="camera-symbol" viewBox="0 0 24 24"><path d="M2 8c0-1.2.8-2 2-2h3l2-3h6l2 3h3c1.2 0 2 .8 2 2v10c0 1.2-.8 2-2 2H4c-1.2 0-2-.8-2-2Z"/><circle cx="12" cy="12.5" r="4"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></symbol>
+    <symbol id="fold" viewBox="0 0 24 24"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6-14v16"/></symbol>
+    <symbol id="help-symbol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4.2 2.78c-.85.4-1.2 1.04-1.2 2.16M12 17h.01"/></symbol>
+    <symbol id="locate" viewBox="0 0 24 24"><path d="M12 22Q4.5 14 4.5 9a7.5 7.5 0 1 1 15 0Q19.5 14 12 22Z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+    <symbol id="sound" viewBox="0 0 24 24"><path d="M2 10v4m5-8v12m5-16v20m5-15v10m5-7v4"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M19.9 15.2A9.1 9.1 0 0 1 8.8 4.1a9.07 9.07 0 1 0 11.1 11.1Z"/><path d="m16 2 .85 3.15L20 6l-3.15.85L16 10l-.85-3.15L12 6l3.15-.85Z"/></symbol>
+    <symbol id="day" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.15 2.15m11.3 11.3 2.15 2.15M4.2 19.8l2.15-2.15m11.3-11.3 2.15-2.15"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+    <symbol id="shrink" viewBox="0 0 24 24"><path d="M9 3v6H3m12-6v6h6m-6 12v-6h6M3 15h6v6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="arrow" viewBox="0 0 36 24"><path d="M2 12h31m-9-8c1 3.5 5 6.8 9 8-4 1.2-8 4.5-9 8"/></symbol>
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="scroll" viewBox="0 0 24 30"><rect x="4" y="1.5" width="16" height="26" rx="8"/><path d="M12 7v5"/></symbol>
+    <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7M7 10h6m-3-3v6"/></symbol>
+    <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="compare" viewBox="0 0 24 24"><path d="M9 4H2v16h7m6-16h7v16h-7M12 2v20"/></symbol>
+    <symbol id="view" viewBox="0 0 24 24"><path d="M1 12Q12-3 23 12 12 27 1 12Z"/><circle cx="12" cy="12" r="3.4"/></symbol>
+    <symbol id="book-sign" viewBox="0 0 24 24"><path d="M12 6C8.7 3.7 4.9 4 2.3 4.6V19c3.4-.9 6.5-.6 9.7 1.3 3.2-1.9 6.3-2.2 9.7-1.3V4.6C19.1 4 15.3 3.7 12 6Zm0 0v14.3M16 4.8v7.3l1.5-1.5 1.5 1.5V4.4"/></symbol>
+    <symbol id="bell-sign" viewBox="0 0 24 24"><path d="M5.7 11.2c0-8.7 12.6-8.7 12.6 0 0 3.1 1.1 4.2 2.7 5.8H3c1.6-1.6 2.7-2.7 2.7-5.8ZM12 2v2.6M9.6 19.6a2.8 2.8 0 0 0 4.8 0M3 6c-.8.8-1.2 2-1.3 3.3M21 6c.8.8 1.2 2 1.3 3.3"/></symbol>
+    <symbol id="ribbon-mark" viewBox="0 0 24 24"><path d="M5 21V4.5C5 3.6 5.6 3 6.5 3h11c.9 0 1.5.6 1.5 1.5V21l-7-4.5Z"/></symbol>
+    <symbol id="chain-link" viewBox="0 0 24 24"><path d="m10 14 4-4m-3-4 2-2a5 5 0 0 1 7 7l-2 2m-5 5-2 2a5 5 0 0 1-7-7l2-2"/></symbol>
+  </defs>
+</svg>
+<main id="museum">
+  <canvas id="world" tabindex="0" aria-label="三维博物馆。按 W A S D 移动，空格跳跃，Shift 冲刺，C 蹲下，鼠标环视，Esc 释放鼠标，F 膜拜，P 同游。"></canvas>
+  <div id="loading" aria-labelledby="arrival-title">
+    <svg class="crest" aria-hidden="true"><use href="#sigil"/></svg>
+    <h1 id="arrival-title">神圣奶蛙博物馆</h1>
+    <div id="arrival-meter">
+      <progress id="arrival-bar" aria-label="入馆进度" max="100" value="4"></progress>
+      <span id="arrival-stage" role="status">正在开启展馆</span>
+      <span id="arrival-percent" aria-hidden="true">4%</span>
+    </div>
+    <p id="arrival-help" role="status"></p>
+    <noscript><p>请开启 JavaScript 后刷新页面，才能进入三维展馆。</p></noscript>
+    <button type="button" id="arrival-retry" class="action" hidden>重新入馆</button>
+    <noscript>请启用 JavaScript 以浏览展厅。</noscript>
+  </div>
+  <div id="shade"></div>
+  <header class="masthead">
+    <button class="brand" type="button" aria-label="神圣奶蛙博物馆，回到天使圣殿" id="home">
+      <svg class="crest" aria-hidden="true"><use href="#sigil"/></svg>
+      <span><strong>神圣奶蛙博物馆</strong><small lang="la">Museum Sacrum Naiwa</small></span>
+    </button>
+    <nav class="tools" aria-label="参观选项">
+      <button class="nav-text" id="together" aria-label="联机同游" title="同游与邀请好友"><svg><use href="#guests"/></svg><span>同游</span><b id="online-count" hidden></b></button>
+      <button class="nav-text" id="map" aria-label="导览地图"><svg><use href="#fold"/></svg><span>导览地图</span></button>
+      <button class="catalog-toggle nav-text" id="catalog" aria-label="馆藏图录"><svg><use href="#grid"/></svg><span>馆藏图录</span><b id="work-total"></b></button>
+      <i class="sep"></i>
+      <button id="journal" aria-haspopup="dialog" title="巡礼手札与奇遇" aria-label="巡礼手札与奇遇"><svg><use href="#book-sign"/></svg><span>手札</span></button>
+      <button class="music" id="music" aria-label="关闭圣乐" aria-pressed="true" title="关闭圣乐">
+        <svg viewBox="0 0 28 26" aria-hidden="true"><path d="M2 11v4"/><path d="M8 7v12"/><path d="M14 3v20"/><path d="M20 6v14"/><path d="M26 10v6"/></svg>
+        <span>圣乐</span>
+      </button>
+      <i class="sep fs-control"></i>
+      <button class="icon-btn fs-control" id="fullscreen" title="全屏观展" aria-label="全屏观展"><svg><use href="#expand"/></svg></button>
+    </nav>
+  </header>
+  <div class="location">
+   <button id="location" title="查看所在位置"><span class="medallion"><svg viewBox="0 0 44 44"><g id="needle"><path d="M22 2L27 22L22 18L17 22Z" fill="currentColor"/><path d="M22 42L17 22L22 26L27 22Z" opacity=".45" fill="currentColor"/></g><circle cx="22" cy="22" r="2" fill="currentColor"/><circle cx="22" cy="22" r="16" stroke-width=".7" stroke-dasharray="1 3" opacity=".7"/></svg></span><span class="where"><small class="place-line"><span id="zone-no">HALL I</span></small><b id="zone-name">天使圣殿</b></span></button>
+   <button id="clock" aria-controls="clock-panel" aria-expanded="false" title="馆内时钟 · 查看昼夜与钟声">
+    <svg class="dial" viewBox="0 0 44 44" aria-hidden="true">
+     <circle cx="22" cy="22" r="21.3" fill="var(--face)" stroke-width=".9"/>
+     <circle cx="22" cy="22" r="17.8" stroke-width="1.35" pathLength="60" stroke-dasharray=".12 .88" opacity=".58"/>
+     <circle cx="22" cy="22" r="16.9" stroke-width="3.2" pathLength="12" stroke-dasharray=".15 .85"/>
+     <path id="hour-hand" d="M22 25l-1.6-9L22 10.4 23.6 16Z" fill="currentColor" stroke="none"/>
+     <path id="minute-hand" d="M22 26.5V7" stroke-width="1.45"/>
+     <circle cx="22" cy="22" r="1.9" fill="var(--pivot)" stroke-width=".85"/>
+    </svg>
+    <span class="clock-readout"><small><span id="clock-phase"></span><i></i><span id="clock-rate"></span></small><time id="museum-time"></time></span>
+   </button>
+   <section id="clock-panel" hidden aria-labelledby="clock-title">
+    <button id="clock-close" class="icon-btn" aria-label="收起时钟"><svg><use href="#close"/></svg></button>
+    <div class="clock-portrait">
+     <svg viewBox="0 0 200 200" class="orrery" aria-hidden="true">
+      <defs>
+       <linearGradient id="dial-day" x2="0" y2="1">
+        <stop stop-color="#5989a6"/><stop offset=".35" stop-color="#b8d5dc"/><stop offset=".61" stop-color="#ffe1ac"/><stop offset="1" stop-color="#cf8961"/>
+       </linearGradient>
+       <linearGradient id="dial-night" x2="0" y2="1">
+        <stop stop-color="#101c36"/><stop offset=".34" stop-color="#354e76"/><stop offset=".61" stop-color="#af98a0"/><stop offset="1" stop-color="#344662"/>
+       </linearGradient>
+       <linearGradient id="dial-foil" x1="0" x2=".76" y2=".85">
+        <stop stop-color="#916634"/><stop offset=".3" stop-color="#ffedbd"/><stop offset=".7" stop-color="#c3954b"/><stop offset="1" stop-color="#fff3bb"/>
+       </linearGradient>
+       <clipPath id="dial-window"><circle cx="100" cy="100" r="69"/></clipPath>
+       <path id="dial-star" d="m0-4 1 3 2 .9-2 1-1 3-1-3-2-1 2-.9Z"/>
+       <path id="dial-tree" d="M0 0q-6-7 0-31Q6-7 0 0Z"/>
+       <g id="dial-wing">
+        <path d="M49 126V102H53A13 13 0 0 1 79 102V126ZM52 101H79M56 101Q60 82 73 95M65 89V86M50 108H76"/>
+        <path d="M55 123v-9a2 2 0 0 1 4 0v9m4 0v-9a2 2 0 0 1 4 0v9"/>
+       </g>
+      </defs>
+      <circle cx="100" cy="100" r="98.6" fill="#162841" stroke="url(#dial-foil)" stroke-width="2.5"/>
+      <circle cx="100" cy="100" r="93.5" fill="none" stroke="#d3ba85" opacity=".62" stroke-width=".6"/>
+      <g clip-path="url(#dial-window)">
+       <path fill="url(#dial-day)" d="M30 30h140v140H30Z"/>
+       <g id="dial-stars" fill="#fff4c2">
+        <path fill="url(#dial-night)" d="M30 30h140v140H30Z"/>
+        <use href="#dial-star" x="68" y="66"/><use href="#dial-star" x="127" y="52"/><use href="#dial-star" x="135" y="77"/>
+        <path d="M50 84h1m5-8h1m29-20h1m27-9h1m-42 7h1m45 14h1m-16-26h1m-12 3h1m54 40h1m-5-14h1m-16 17h1m-52-13h1m32-14h1" stroke="#fff4c2" stroke-width="1.5"/>
+       </g>
+       <path d="M30 105q16-13 36-6t30-4q14-7 29 2t45-2v76H30Z" fill="#5b7081" opacity=".54"/>
+       <g stroke="#ffe6af" fill="#304661" stroke-width=".85" stroke-linejoin="round">
+        <use href="#dial-wing"/><use href="#dial-wing" transform="translate(200) scale(-1 1)"/>
+        <path d="M71 126V95h3q1-20 22-27v-5l4-5 4 5v5q21 7 22 27h3v31Z"/>
+        <path d="M71 95h58M72 99h56M76 91h48M81 91q0-15 16-23M119 91q0-15-16-23M91 91q1-16 8-23M109 91q-1-16-8-23M96 68h8M96 64h8M100 53v7"/>
+        <path d="M72 124v-5h56v5M77 116v-10a3 3 0 0 1 6 0v10m34 0v-10a3 3 0 0 1 6 0v10M87 116v-8l13-6 13 6v8"/>
+        <path d="M93 125v-8a7 7 0 0 1 14 0v8" fill="#edc57b"/>
+       </g>
+       <g fill="#1c344a"><use href="#dial-tree" x="48" y="126"/><use href="#dial-tree" x="155" y="126"/><use href="#dial-tree" x="146" y="132"/>
+        <path d="M30 118q45 12 70 7t70-4v49H30Z"/>
+       </g>
+       <path d="M77 132h42m-23 4h33m-67 2h24m2 4h23m-31 5h23m5-1h10m-26 6h12" fill="none" stroke="#c5b68b" opacity=".82"/>
+      </g>
+      <circle cx="100" cy="100" r="69" fill="none" stroke="#fae0a9"/>
+      <circle cx="100" cy="100" r="73" fill="none" stroke="#7c9cce" stroke-width="2" opacity=".96"/>
+      <circle id="dial-light" cx="100" cy="100" r="73" fill="none" stroke="url(#dial-foil)" pathLength="24" stroke-width="2"/>
+      <circle cx="100" cy="100" r="78" fill="none" pathLength="24" stroke="#f8dca9" stroke-width="3.3" stroke-dasharray=".06 .94"/>
+      <g fill="#fff1c6" text-anchor="middle" font-size="10.5" font-family="var(--roman)" font-weight="600">
+       <text x="100" y="17">12</text><text x="186" y="104">18</text><text x="100" y="190">00</text><text x="14" y="104">06</text>
+      </g>
+      <g id="dial-orbit">
+       <circle cx="100" cy="27" r="10" fill="#182d49" stroke="#ffdb96" stroke-width="1.1"/>
+       <use id="dial-orb" x="93" y="20" width="14" height="14" stroke="#ffe697" stroke-width="2" stroke-linecap="round" fill="#ffdb85"/>
+      </g>
+     </svg>
+     <div class="clock-copy">
+      <h2 id="clock-title">馆内时钟</h2>
+      <time id="clock-large"></time>
+      <p><svg class="ico"><use id="clock-sign"/></svg><span id="clock-period"></span><i></i><span id="clock-scale"></span></p>
+     </div>
+    </div>
+    <div class="clock-counts">
+     <p><span><svg class="ico"><use id="clock-next-sign"/></svg><span id="clock-next"></span> <time id="clock-change"></time></span><b id="clock-countdown"></b></p>
+     <p><span><svg class="ico"><use href="#bell-sign"/></svg><span id="clock-next-bell"></span> <time id="clock-chime"></time></span><b id="clock-bell-countdown"></b></p>
+    </div>
+    <p id="clock-explain"></p>
+   </section>
+  </div>
+  <div id="discovery" hidden role="status"><i></i><div><strong></strong><span></span></div></div>
+  <aside id="courtesy" hidden>
+   <svg class="courtesy-sigil" viewBox="0 0 48 48" aria-hidden="true">
+    <circle cx="24" cy="24" r="21.5" opacity=".25"/>
+    <circle id="courtesy-hand" cx="24" cy="24" r="21.5" pathLength="100" stroke-dasharray="100" transform="rotate(-90 24 24)"/>
+    <ellipse cx="17.5" cy="26" rx="9" ry="5" transform="rotate(32 17.5 26)"/>
+    <ellipse cx="30.5" cy="26" rx="9" ry="5" transform="rotate(-32 30.5 26)"/>
+    <path d="M24 7q.9 6.2 5.5 7.2Q24.9 15.2 24 21q-.9-5.8-5.5-6.8Q23.1 13.2 24 7ZM24 33l1.6 2.8L24 39l-1.6-3.2Z" fill="currentColor" stroke="none"/>
+   </svg>
+   <div role="status"><strong id="courtesy-title"></strong><span id="courtesy-note"></span></div>
+   <small id="courtesy-seconds" aria-hidden="true"></small>
+  </aside>
+  <div id="group-timer" role="status" hidden></div>
+  <div id="ops">
+    <div id="guidance"><kbd>W A S D</kbd> 行走 <i></i>移动鼠标环视</div>
+    <div id="release"><kbd>N</kbd> 视角　<kbd data-key="wheel">R</kbd> 动作轮盘　<kbd>Esc</kbd> 释放鼠标</div>
+    <button id="perspective" aria-label="第三人称视角" title="切到第三人称 · N" aria-pressed="false" aria-keyshortcuts="N">
+     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8V5a2 2 0 0 1 2-2h3m8 0h3a2 2 0 0 1 2 2v3m0 8v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3"/><circle cx="12" cy="9.3" r="3"/><path d="M6.8 18c.7-5.2 9.7-5.2 10.4 0"/></svg><span>视角</span><kbd>N</kbd>
+    </button>
+    <button id="acts" aria-label="动作轮盘" title="动作轮盘" aria-haspopup="dialog" aria-controls="repertoire"><svg><use href="#frog-smile"/></svg><span>动作</span><kbd data-key="wheel">R</kbd></button>
+    <button id="help" aria-label="漫游设置与操作指南" title="漫游设置与操作指南"><svg viewBox="0 0 24 24"><path d="M3 7h4m5 0h9M3 17h9m5 0h4"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></svg><span>设置</span></button>
+  </div>
+  <section id="gestures" aria-label="展厅互动">
+   <button id="sit" hidden><kbd>X</kbd><svg><use href="#seat"/></svg><span>坐下</span></button>
+   <button id="portrait" title="在长凳上合影，拖动旋转视角" aria-pressed="false" hidden><kbd>V</kbd><svg><use href="#guests"/></svg><span>合影</span></button>
+   <button id="shutter" title="保存 4K 合影" hidden><kbd>K</kbd><svg><use href="#camera-symbol"/></svg><span>拍照</span></button>
+   <button id="object-tag" hidden></button>
+   <button id="worship" hidden><kbd data-key="pray">F</kbd><svg><use href="#prayer"/></svg><span id="prayer-verb">膜拜</span><span id="prayer-site" hidden></span></button>
+  </section>
+  <aside id="reply" aria-live="polite" hidden><div><svg><use href="#star"/></svg><strong id="answer-title"></strong><svg><use href="#star"/></svg></div><span id="answer-line"></span><small id="answer-count"></small></aside>
+  <span id="crosshair" hidden></span>
+  <div id="joystick"><div></div></div>
+  <div id="touch-moves">
+   <button id="duck" aria-label="切换蹲下或站起" aria-pressed="false" title="蹲下"><svg viewBox="0 0 24 24"><circle cx="15.5" cy="4.5" r="2.25"/><path d="m14 9-4-1-6 6 8 1.5-4 5m-1-7L9 9l5 4 6 1M6 21h6"/></svg></button>
+   <button id="jump" aria-label="跳跃" title="跳跃"><svg viewBox="0 0 24 24"><path d="m5 11 7-7 7 7M12 5v13M4 20h16"/></svg></button>
+  </div><button id="abort" hidden></button>
+  <button id="restore" hidden>显示菜单</button>
+</main>
+<dialog id="directory" class="surface" aria-labelledby="guide-title">
+  <header class="bar"><button class="backlink" data-dismiss><svg class="flip"><use href="#arrow"/></svg>返回展厅</button><nav id="plan-levels" aria-label="切换地图楼层"><button type="button" aria-controls="floor-plan destinations" aria-pressed="true">一层<span>主馆</span></button><button type="button" aria-controls="floor-plan destinations" aria-pressed="false">二层<span>回廊</span></button></nav><button data-dismiss class="icon-btn" aria-label="关闭地图"><svg><use href="#close"/></svg></button></header>
+  <div class="map-sheet"><div class="plan-info"><h2 id="guide-title" tabindex="-1">导览地图</h2><p id="plan-note"></p><div id="destinations"></div></div><div class="plan-area"><canvas id="floor-plan" width="1050" height="1050" aria-label="场馆平面图"></canvas><div class="key"><span>▲ 你的位置</span><span>● 雕像</span><span>━ 挂画</span><span class="seat-key">━ 长凳</span><span id="map-peers" hidden>● 同伴</span></div></div></div>
+</dialog>
+<dialog id="repertoire" aria-labelledby="act-title" aria-describedby="act-help">
+ <div id="act-dial">
+  <svg class="bezel" viewBox="-250 -250 500 500" aria-hidden="true">
+   <defs>
+    <linearGradient id="dial-metal" x1="0" y1="0" x2=".35" y2="1">
+     <stop stop-color="#fff5cd"/><stop offset=".48" stop-color="#be924e"/><stop offset="1" stop-color="#edce95"/>
+    </linearGradient>
+    <radialGradient id="dial-light" gradientUnits="userSpaceOnUse" r="226">
+     <stop offset=".32" stop-color="#d3ab6f"/><stop offset=".47" stop-color="#f1deb5"/><stop offset="1" stop-color="#fff6dd"/>
+    </radialGradient>
+   </defs>
+   <g fill="none" stroke="url(#dial-metal)">
+    <circle r="240"/><circle r="228" stroke-width="2"/><circle r="73"/>
+    <circle r="234" stroke-dasharray=".9 8.289" stroke-width="4"/>
+   </g>
+   <path id="wedge" fill="url(#dial-light)" d="M-159.8-161.3A227 227 0 0 1 159.8-161.3L51.5-53A74 74 0 0 0-51.5-53Z"/>
+   <g id="dial-marks" fill="currentColor"></g>
+  </svg>
+  <div id="act-list"></div>
+  <button id="act-center" type="button" aria-label="取消动作" autofocus>
+   <svg viewBox="0 0 96 60" aria-hidden="true"><use href="#sigil"/></svg>
+   <strong id="act-title">动作轮盘</strong>
+   <small id="act-state"></small>
+  </button>
+ </div>
+ <div class="dial-caption">
+  <p id="act-help" role="status"></p>
+  <nav aria-label="动作选项">
+   <button id="act-clues"><svg><use href="#book-sign"/></svg><span>玩法手札</span></button>
+   <button id="edit-acts"><svg><use href="#dial"/></svg>动作设置</button>
+  </nav>
+ </div>
+ <i id="dial-pointer" hidden aria-hidden="true"></i>
+</dialog>
+<dialog id="passport" aria-labelledby="journal-title">
+ <header class="folio-tools">
+   <button id="chapter-halls" aria-current="location">展厅印章</button>
+   <button id="chapter-events">钟点与奇遇</button>
+   <button class="icon-btn close-help" data-dismiss aria-label="合上手札"><svg><use href="#close"/></svg></button>
+ </header>
+ <div class="folio">
+   <section class="folio-halls">
+     <div class="folio-caption"><span lang="la">Liber Peregrini</span><span id="seal-total"></span></div>
+     <h2 id="journal-title" tabindex="-1">巡礼手札</h2>
+     <p>每厅膜拜一次即可盖章。点印章可前往展厅。</p>
+     <div id="hall-seals"></div>
+     <div class="folio-footer"><svg><use href="#sigil"/></svg><strong id="folio-rank"></strong></div>
+   </section>
+   <section class="folio-events">
+     <div class="folio-caption"><span lang="la">Horae et Mirabilia</span></div>
+     <h3 id="events-title" tabindex="-1">钟点与奇遇</h3>
+     <div class="bell-line"><svg class="ico"><use href="#bell-sign"/></svg><strong id="folio-clock"></strong><span id="bell-time"></span></div>
+     <div id="event-seals"></div>
+     <p class="folio-note">馆内一昼夜为 12 分钟。印章保存在此浏览器。</p>
+   </section>
+ </div>
+</dialog>
+<dialog class="help-dialog" id="companions" aria-labelledby="together-title">
+ <button class="icon-btn close-help" data-dismiss aria-label="关闭同游"><svg><use href="#close"/></svg></button>
+ <div class="line-flag"><svg><use href="#guests"/></svg><span id="online-state"></span></div>
+ <div class="companions-heading"><h2 id="together-title" tabindex="-1">结伴同游</h2><button class="action" id="selfie"><svg><use href="#camera-symbol"/></svg><kbd>B</kbd><span>合影</span></button></div>
+ <p class="group-intro" id="invitation"></p>
+ <div id="group-body">
+   <div class="group-photo"><button id="gather"><svg><use href="#guests"/></svg>集体合照</button><small id="gather-note"></small></div>
+   <header id="my-pass"><i id="my-cloak"></i><strong id="my-name"></strong><small id="my-id"></small><button id="group-acts" class="action"><svg><use href="#frog-smile"/></svg> 动作</button></header>
+   <div class="group-roster" id="party-rows"></div>
+   <div id="link-line"><button id="invite" class="inspect">复制同行链接</button><div><small>同行码</small><strong id="pass-code"></strong></div></div>
+   <form id="join-form"><input id="join-code" placeholder="粘贴好友链接或同行码" aria-label="好友链接或同行码" autocomplete="off" maxlength="512"><button class="action" type="submit">加入</button></form>
+   <p id="link-notice" role="status" hidden></p>
+   <input id="copy-url" aria-label="可手动复制的邀请链接" readonly hidden>
+   <p class="group-tip" id="address-tip"></p>
+ </div>
+ <footer class="group-foot"><button id="switch-solo" class="subtle"></button><button class="subtle" id="exit-party" hidden>退出小组</button><button class="action" data-dismiss>回到展厅 <svg><use href="#arrow"/></svg></button></footer>
+</dialog>
+<dialog id="instruction" class="help-dialog" aria-labelledby="help-title">
+ <button class="icon-btn close-help" data-dismiss aria-label="关闭指南"><svg><use href="#close"/></svg></button>
+ <h2 id="help-title" tabindex="-1">漫游设置</h2>
+ <div class="pref-tabs" aria-label="设置类别" role="group">
+  <button id="tab-walk" aria-pressed="true" aria-controls="walk-settings">画面与漫游</button>
+  <button id="tab-actions" aria-pressed="false" aria-controls="act-settings">动作与快捷键</button>
+ </div>
+ <div class="preferences" id="walk-settings">
+  <label class="switch-row" id="view-row"><span>第三人称视角 <kbd>N</kbd></span><input type="checkbox" role="switch" id="third-person" aria-describedby="view-hint"></label>
+  <p id="view-hint"></p>
+  <div class="render-settings">
+   <div class="render-heading"><span>画质</span><output id="pixels"></output></div>
+   <div id="quality" role="group" aria-label="渲染画质">
+    <button data-quality="auto">自动</button><button data-quality="eco">轻量</button><button data-quality="ultra">原生 4K</button>
+   </div>
+   <p id="render-note"></p>
+   <button id="save-picture" class="action"><svg><use href="#camera-symbol"/></svg>拍摄 4K 照片 <kbd>K</kbd></button>
+  </div>
+  <div class="slider-row"><label for="look-rate">转向灵敏度</label><input id="look-rate" type="range" min="30" max="220" step="5" value="100"><output for="look-rate"></output></div>
+  <div class="slider-row"><label for="walk-rate">行走速度</label><input id="walk-rate" type="range" min="50" max="160" step="5" value="100"><output for="walk-rate"></output></div>
+  <div class="slider-row"><label for="reading-range">展签距离</label><input id="reading-range" type="range" min="0" max="4" step="1" value="2" aria-describedby="reading-hint"><output for="reading-range"></output></div>
+  <p id="reading-hint"></p>
+  <label class="switch-row" id="auto-row"><span>按 WASD 自动开启鼠标环视</span><input type="checkbox" role="switch" id="auto-aim" checked></label>
+  <label class="switch-row"><span>行走时镜头轻微起伏</span><input type="checkbox" role="switch" id="footfall" checked></label>
+ </div>
+ <div class="preferences" id="act-settings" hidden>
+  <div class="slider-row"><label for="prayer-range">膜拜距离</label><input id="prayer-range" type="range" min="0" max="4" step="1" value="2" aria-describedby="prayer-hint"><output for="prayer-range"></output></div>
+  <p id="prayer-hint"></p>
+  <div id="bindings"></div>
+  <p id="key-hint" role="status"></p>
+  <div id="key-choices" hidden></div>
+  <label class="switch-row"><span>动作音效与钟声</span><input type="checkbox" role="switch" id="ritual-audio" checked></label>
+ </div>
+ <details class="instructions"><summary>操作指南</summary><div id="manual"></div></details>
+ <footer class="prefs-bottom"><button id="reset-walk">恢复默认</button><button class="inspect" data-dismiss>继续参观 <svg><use href="#arrow"/></svg></button></footer>
+</dialog>
+<dialog id="archive" class="surface" aria-labelledby="archive-heading">
+  <header class="bar">
+    <button class="backlink" data-dismiss><svg class="flip"><use href="#arrow"/></svg>返回展厅</button>
+    <span class="bar-mid" lang="en">Collection</span>
+    <button class="icon-btn" data-dismiss title="关闭图录" aria-label="关闭图录"><svg><use href="#close"/></svg></button>
+  </header>
+  <div class="archive-body">
+    <div class="table-title"><h2 id="archive-heading">馆藏图录</h2><div id="filters" aria-label="按类别查看" role="group"></div></div>
+    <div class="index-controls">
+      <label class="index-search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.9"/><path d="m15.5 15.5 6 6"/></svg><input type="search" id="art-search" aria-label="搜索作品、画家或展厅" autocomplete="off" placeholder="搜作品、原作画家或展厅"></label>
+      <label class="index-room"><select id="art-area" aria-label="按展厅选择"><option value="">所有展区</option></select></label>
+      <label class="unseen"><input type="checkbox" id="unseen">只看未读展签</label>
+      <output id="art-summary" aria-live="polite"></output>
+    </div>
+    <div id="art-list"></div>
+    <div id="no-work" hidden><span>这里没有符合条件的藏品。</span><button class="action">查看全部</button></div>
+    <footer class="colophon">
+      <span>神圣奶蛙博物馆 · 网络二创特展</span><button id="sources">作品来源与鸣谢 <svg><use href="#diagonal"/></svg></button>
+    </footer>
+  </div>
+</dialog>
+<dialog id="exhibit" class="surface" aria-labelledby="work-heading">
+  <header class="bar">
+    <button id="back" class="backlink"><svg class="flip"><use href="#arrow"/></svg><span>返回展厅</span></button>
+    <button class="bar-mid" id="visit-hall"></button>
+    <button class="icon-btn" data-dismiss aria-label="关闭藏品" title="关闭藏品"><svg><use href="#close"/></svg></button>
+  </header>
+  <div class="view-content">
+    <div class="art-bay" id="art-bay"></div>
+    <article class="label">
+      <div class="serial-line">
+        <div class="serial" id="serial"></div>
+        <button id="bookmark" type="button" aria-label="收藏这件作品" aria-pressed="false" title="收藏到本机图录"><svg><use href="#ribbon-mark"/></svg><span>收藏</span></button>
+        <button id="copy-work" type="button" title="复制展位链接，不带同行码" aria-label="复制展位链接"><svg><use href="#chain-link"/></svg><span aria-live="polite">分享</span></button>
+      </div>
+      <input id="work-url" aria-label="手动复制展位链接" readonly hidden>
+      <p id="bookmark-note" role="status" hidden>浏览器不允许保存，收藏仅在本次参观有效。</p>
+      <h2 tabindex="-1" id="work-heading"></h2>
+      <p class="english" id="english" lang="en"></p>
+      <p class="medium" id="medium"></p>
+      <p class="note" id="note"></p>
+      <div class="study-tools" id="study-tools"></div>
+      <div class="credits" id="credits"></div>
+    </article>
+  </div>
+  <footer class="work-nav">
+    <button class="backlink" id="earlier"><svg class="flip"><use href="#arrow"/></svg>上一件</button>
+    <span id="count"></span>
+    <button class="backlink" id="later">下一件<svg><use href="#arrow"/></svg></button>
+  </footer>
+</dialog>
+<dialog id="lightbox" class="surface" aria-label="放大观赏">
+  <div class="zoom-pane" id="zoom-pane">
+    <img id="zoom-img" alt="" draggable="false">
+    <div id="source-layer" hidden><img id="zoom-source" alt="" draggable="false"></div>
+    <div id="split-line" role="slider" aria-label="左侧采集原图所占比例" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" hidden>
+      <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M13 13l-5 5 5 5m10-10 5 5-5 5"/></svg>
+    </div>
+  </div>
+  <div class="edition-switch" id="versions" role="group" aria-label="画作版本" hidden>
+    <button data-edition="source">采集原图</button>
+    <button data-edition="split"><svg class="ico" aria-hidden="true"><use href="#compare"/></svg>对照</button>
+    <button data-edition="paint">AI 重绘</button>
+  </div>
+  <p id="edition-status" role="status" hidden></p>
+  <div class="zoom-tools">
+   <button id="focus-detail" hidden><svg aria-hidden="true"><use href="#zoom"/></svg><span>看细节</span></button>
+   <div class="zoom-controls">
+    <button id="zoom-out" class="icon-btn" aria-label="缩小"><svg><use href="#minus"/></svg></button>
+    <button id="zoom-reset" title="还原" aria-label="还原大小">100%</button>
+    <button id="zoom-in" class="icon-btn" aria-label="放大"><svg><use href="#plus"/></svg></button>
+   </div>
+  </div>
+  <button data-dismiss class="icon-btn close-zoom" aria-label="关闭大图"><svg><use href="#close"/></svg></button>
+</dialog>
+<dialog id="imprint" class="surface" aria-labelledby="credit-heading">
+  <header class="bar">
+    <button class="backlink" data-dismiss><svg class="flip"><use href="#arrow"/></svg>返回图录</button>
+    <span class="bar-mid" lang="en">Colophon</span>
+    <button class="icon-btn" data-dismiss aria-label="关闭来源"><svg><use href="#close"/></svg></button>
+  </header>
+  <article id="source-body"></article>
+</dialog>
+<div role="status" id="status"></div>
+<script>
+// Keep recovery available even if the external bundle itself fails.
+window.museumUnavailable=function(message){
+ const get=id=>document.getElementById(id);
+ document.body.dataset.ready='failed';
+ get('loading').hidden=false;
+ get('arrival-meter').hidden=true;
+ get('arrival-help').textContent=message;
+ const button=get('arrival-retry');
+ button.hidden=false;button.onclick=()=>location.reload();button.focus();
+};
+function checkEntrance(){
+ if(!document.body.dataset.ready&&document.getElementById('arrival-bar').value===4)
+   window.museumUnavailable('展馆程序未能启动。请检查网络连接，或使用新版浏览器重试。');
+}
+window.addEventListener('load',checkEntrance,{once:true});
+window.addEventListener('error',event=>{
+ if(event.target&&event.target.tagName==='SCRIPT')checkEntrance();
+},true);
+// A script request may stall before the main program has a chance to run.
+// Leave it alive and let a late response continue without a manual retry.
+setTimeout(()=>{
+ if(document.body.dataset.ready||document.getElementById('arrival-bar').value!==4)return;
+ document.getElementById('arrival-help').textContent='正在等待展馆程序。可以继续等候，或重新入馆。';
+ const button=document.getElementById('arrival-retry');
+ button.hidden=false;button.onclick=()=>location.reload();
+},15000);
+</script>
+<script>/*PAYLOAD*/</script>
+<script>/*MUSEUM*/</script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+name: naiwa
+services:
+  museum:
+    build: .
+    restart: unless-stopped
+    init: true
+    ports:
+      - "127.0.0.1:4179:4179"
+    environment:
+      MAX_VISITORS: "${MAX_VISITORS:-800}"
+      VISIBLE_PEERS: "${VISIBLE_PEERS:-10}"
+      PUBLIC_ORIGIN: "${PUBLIC_ORIGIN:-}"
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    cpus: 1.50
+    mem_limit: 512m
+    ulimits:
+      nofile:
+        soft: 16384
+        hard: 32768
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4179/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 4s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: 8m
+        max-file: "2"
